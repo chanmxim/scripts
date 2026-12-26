@@ -8,120 +8,128 @@ EMAIL=chanmxim@gmail.com
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 PACMAN_PKGS=(
-  # ---------------------------------------
-  # System Core & Networking 
-  # ---------------------------------------
-  "linux-lts"
-  "linux-lts-headers"
-  "networkmanager"
-  "firewalld"
-  "base-devel"
-  "curl"
-  "wget"
-  "unzip"
-  "unrar"
-  "zram-generator"
+    # ---------------------------------------
+    # System Core & Networking 
+    # ---------------------------------------
+    "linux-lts"
+    "linux-lts-headers"
+    "networkmanager"
+    "firewalld"
+    "base-devel"
+    "curl"
+    "wget"
+    "unzip"
+    "unrar"
+    "zram-generator"
 
-  # ---------------------------------------
-	# Terminal Utilities
-  # ---------------------------------------
-  "zsh"
-  "zsh-completions"
-  "zsh-syntax-highlighting"
-  "tmux"
-  "stow"
-	"wl-clipboard"
-	"ripgrep"
-	"fd"
-	"fzf"
-	"bat"
-	"less"
-	"tree"
+    # ---------------------------------------
+    # Terminal Utilities
+    # ---------------------------------------
+    "zsh"
+    "zsh-completions"
+    "zsh-syntax-highlighting"
+    "tmux"
+    "stow"
+    "wl-clipboard"
+    "ripgrep"
+    "fd"
+    "fzf"
+    "bat"
+    "less"
+    "tree"
+    "nmap"
 
-  # ---------------------------------------
-	# Other Utilities
-  # ---------------------------------------
-  "usbutils"
-  "xdg-utils"
-  "v4l2loopback-dkms"
+    # ---------------------------------------
+    # Other Utilities
+    # ---------------------------------------
+    "usbutils"
+    "xdg-utils"
+    "v4l2loopback-dkms"
+    "xorg-xhost"
+    "hyprpolkitagent"
 
-  # ---------------------------------------
-	# Ricing
-  # ---------------------------------------
-	"starship"
-	"fastfetch"
-  "ttf-jetbrains-mono-nerd"
-  "hyprpaper"
-  "rofi"
-  "waybar"
-  "swaync"
+    # ---------------------------------------
+    # Ricing
+    # ---------------------------------------
+    "starship"
+    "fastfetch"
+    "ttf-jetbrains-mono-nerd"
+    "hyprpaper"
+    "rofi"
+    "waybar"
+    "swaync"
 
-  # ---------------------------------------
-  # Version Control & Devops
-  # ---------------------------------------
-  "git"
-  "lazygit"
-  "docker"
-  "docker-compose"
-  
-  # ---------------------------------------
-	# Programming Languages & Toolchains 
-  # ---------------------------------------
-  # C/C++
-  "clang"
-  "cmake"
-  "make"
-  "gcc"
+    # ---------------------------------------
+    # Version Control & Devops
+    # ---------------------------------------
+    "git"
+    "lazygit"
+    "docker"
+    "docker-compose"
 
-  # Javascript
-	"nodejs"
-	"npm"
-  "typescript"
-  "typescript-language-server"
+    # ---------------------------------------
+    # Programming Languages & Toolchains 
+    # ---------------------------------------
+    # C/C++
+    "clang"
+    "cmake"
+    "make"
+    "gcc"
 
-  # Python
-  "pyright"
-  "python"
+    # Javascript
+    "nodejs"
+    "npm"
+    "typescript"
+    "typescript-language-server"
 
-  # Rust
-  "rustup"
-  "rust-analyzer"
+    # Python
+    "pyright"
+    "python"
 
-  # Go
-  "go"
-  "gopls"
+    # Rust
+    "rustup"
+    "rust-analyzer"
 
-  # Others
-  "bash-language-server" 
-  "lua-language-server"
-  "vscode-html-languageserver"
-  "vscode-css-languageserver"
-  "vscode-json-languageserver"
-  "typos-lsp"
+    # Go
+    "go"
+    "gopls"
 
-  # ---------------------------------------
-  # Editors
-  # ---------------------------------------
-  "neovim"
+    # Others
+    "hugo"
+    "bash-language-server" 
+    "lua-language-server"
+    "vscode-html-languageserver"
+    "vscode-css-languageserver"
+    "vscode-json-languageserver"
+    "typos-lsp"
 
-  # ---------------------------------------
-	# GUI Applications 
-  # ---------------------------------------
-	"firefox"
-  "kdenlive"
-  "gimp"
-  "audacity"
-  "obs-studio"
-  "discord"
-  "loupe"
-  "mpv"
-  "timeshift"
-  "nwg-look"
-  "pavucontrol"
+    # ---------------------------------------
+    # Editors
+    # ---------------------------------------
+    "neovim"
+    "yazi"
+
+    # ---------------------------------------
+    # GUI Applications 
+    # ---------------------------------------
+    # jetbrains toolbox (not included in pacman)
+    "firefox"
+    "kdenlive"
+    "gimp"
+    "audacity"
+    "obs-studio"
+    "discord"
+    "telegram-desktop"
+    "steam"
+    "loupe"
+    "mpv"
+    "timeshift"
+    "nwg-look"
+    "pavucontrol"
 )
 
 AUR_PKGS=(
-	"google-chrome"	
+    "google-chrome"	
 )
 
 echo "Starting Arch Linux Post-Install..."
@@ -278,7 +286,7 @@ echo "Cloning and applying dotfiles..."
 #     # (Avoids stowing the whole directory which caused the folder symlink bug)
 #     echo 'Stowing configurations...'
 #     cd ~/dotfiles
-#     stow zsh bash fastfetch nvim common starship tmux hyprland kitty rofi waybar
+#     stow zsh bash fastfetch nvim common starship tmux hyprland kitty rofi waybar clang
 #
 #     echo 'Dotfiles applied successfully!'
 # "
